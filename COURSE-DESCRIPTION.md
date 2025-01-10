@@ -1,0 +1,2 @@
+## COURSE DESCRIPTION
+A detailed study of methods used in bioinformatics and the application of bioinformatics to modern biology. Topics include accessing public databases to acquire data, genomic technologies & data analysis, phylogenetic inference using parsimony, maximum likelihood and Bayesian approaches, phylogenetic comparative methods, and protein modeling, visualization & in-silico mutagenesis
