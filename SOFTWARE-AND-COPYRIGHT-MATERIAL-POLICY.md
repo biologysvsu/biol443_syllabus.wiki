@@ -1,0 +1,5 @@
+The use of software and digital resources in this course is governed by Saginaw Valley State University’s Internet and Network Acceptable Use Policy. Students must adhere to the following:
+- Authorized Use: Software provided for coursework (e.g., BLAST, PyMOL, etc.) must only be used for educational purposes related to this class. Unauthorized access or use of software and systems is prohibited.
+- Copyright Compliance: Students must ensure compliance with all copyright laws when using and sharing digital resources, datasets, or course materials. This includes refraining from unauthorized duplication or distribution of copyrighted content.
+- Integrity of Resources: Students are expected to use computing resources responsibly, avoiding actions that disrupt or interfere with the functionality of software or systems provided.
+For detailed guidelines, refer to the full [SVSU Internet and Network Acceptable Use Policy](https://www.svsu.edu/operationsmanual/informationtechnology/internetnetworkacceptableusepolicy46-1/).
