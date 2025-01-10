@@ -1,2 +1,3 @@
 Students are expected to attend all scheduled classes and complete assignments on time. To accommodate unforeseen circumstances, the lowest grade in both the homework and in-class participation categories will be dropped. No makeup assignments or in-class participation grades will be allowed without proper documentation of emergencies (e.g., medical or legal).
+
 Students should utilize the flexibility of the dropped grades to manage minor conflicts or emergencies without contacting the instructor. Routine makeup requests will not be entertained. In cases of documented emergencies, communication must be clear and timely.
