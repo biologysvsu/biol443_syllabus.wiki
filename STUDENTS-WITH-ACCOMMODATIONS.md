@@ -1,0 +1,1 @@
+Every effort will be made to ensure that all students may access and participate equally in laboratory and lecture activities. To coordinate this support, you must contact the Office of Accessibility Resources and Accommodations (accessibility@svsu.edu).
